@@ -8,7 +8,7 @@ Full-stack take-home for **LedgersCFO**: search the public iTunes album catalog,
 |---------|-----|
 | **Frontend** | https://vinyl-vault-chi.vercel.app |
 | **Backend (health)** | https://api-production-dff7.up.railway.app/api/health |
-| **Repository** | https://github.com/Shailendra0320/vinyl-vault |
+| **Repository** | https://github.com/Shailendra0320/VinylVault |
 
 > Tip: open the **frontend** URL to use the app. The API root returns 403 by design — use `/api/health` or call authenticated `/api/*` routes.
 

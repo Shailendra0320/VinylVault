@@ -1,0 +1,23 @@
+# Root
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+
+# Backend
+backend/target/
+backend/data/
+backend/*.iml
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Env secrets
+.env
+*.pem
+
+backend/deploy/
+frontend/.vercel/
